@@ -68,6 +68,7 @@ Earth world. For a busy server, downloading the data in advance makes exploring 
 | [How it works](How-it-works) | What each part of the mod does to world generation |
 | [Building from source](Building-from-source) | Compiling the mod and running the test server |
 | [Updating Minecraft](Updating-Minecraft) | Moving the mod to a new game version |
+| [Compatibility](Compatibility) | Which other mods it has been tested with |
 | [FAQ and limitations](FAQ-and-limitations) | Known limits and what has not been tested |
 
 ## Status

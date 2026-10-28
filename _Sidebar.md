@@ -6,6 +6,7 @@
 - [Radio](Radio)
 - [Monuments](Monuments)
 - [Finding places](Finding-places)
+- [Compatibility](Compatibility)
 - [How it works](How-it-works)
 - [Building from source](Building-from-source)
 - [Updating Minecraft](Updating-Minecraft)
