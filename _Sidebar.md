@@ -3,6 +3,7 @@
 - [Installing on a server](Installing-on-a-server)
 - [Getting the data](Getting-the-data)
 - [Configuration](Configuration)
+- [Biomes](Biomes)
 - [Radio](Radio)
 - [Monuments](Monuments)
 - [Finding places](Finding-places)
